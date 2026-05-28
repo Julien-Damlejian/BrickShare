@@ -1,0 +1,18 @@
+# Configuration sensible
+config/database.php
+
+# Fichiers uploadés par les utilisateurs
+uploads/
+
+# Dépendances Composer (équivalent node_modules)
+vendor/
+
+# Fichiers système Linux
+.DS_Store
+Thumbs.db
+
+# Fichiers VSCode
+.vscode/
+
+# Logs PHP
+*.log
